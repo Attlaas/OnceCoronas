@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.39.0",
+  "version": "7.40.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "82a90391369a2d664c4155f24200a0c52ec852b5da12040dafd2fe81c67d254f",
-    "bytes": 2321487,
-    "notas": "Faros en el temporal: con lluvia o niebla los coches de la ciudad encienden los faros, que brillan más sobre el suelo mojado.",
-    "fecha": "2026-11-28"
+    "sha256": "128800015adc7ad3c4c44ec0fbff68f664d0c01260cd3174f224e3a648b8d85e",
+    "bytes": 2325699,
+    "notas": "Farolas en las calles: con lluvia o niebla se encienden y dejan charcos de luz cálida en el asfalto.",
+    "fecha": "2026-11-29"
   }
 }
