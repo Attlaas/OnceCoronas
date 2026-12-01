@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.41.0",
+  "version": "7.42.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "ee4c8846500adaf478b4c076b52ba56c4d9007d392631254e33269e09d65b6a8",
-    "bytes": 2329121,
-    "notas": "Salpicaduras: con el suelo mojado los coches y vehículos levantan agua al pasar.",
-    "fecha": "2026-11-30"
+    "sha256": "ae82ab00a776c3c41c411030ca42f88dafd2e8e0efbf112e993cc838605fb61d",
+    "bytes": 2332011,
+    "notas": "Más fluido en móviles y equipos modestos: sombras escalonadas en calidad media y baja, y modo ligero automático si la partida va lenta.",
+    "fecha": "2026-12-01"
   }
 }
