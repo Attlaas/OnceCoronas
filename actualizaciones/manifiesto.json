@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.42.0",
+  "version": "7.43.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "ae82ab00a776c3c41c411030ca42f88dafd2e8e0efbf112e993cc838605fb61d",
-    "bytes": 2332011,
-    "notas": "Más fluido en móviles y equipos modestos: sombras escalonadas en calidad media y baja, y modo ligero automático si la partida va lenta.",
-    "fecha": "2026-12-01"
+    "sha256": "54ab1614efd81eb736f10c594308836e27b0469ce235304b1cc1a3ac2e8bc385",
+    "bytes": 2332597,
+    "notas": "Menos trabajo por fotograma: los grupos de modelos vacíos ya no se procesan al dibujar ni en las sombras.",
+    "fecha": "2026-12-02"
   }
 }
