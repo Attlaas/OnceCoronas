@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.43.0",
+  "version": "7.44.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "54ab1614efd81eb736f10c594308836e27b0469ce235304b1cc1a3ac2e8bc385",
-    "bytes": 2332597,
-    "notas": "Menos trabajo por fotograma: los grupos de modelos vacíos ya no se procesan al dibujar ni en las sombras.",
-    "fecha": "2026-12-02"
+    "sha256": "db433bd6cf719e7b1779087fde281776c41167f17a80268e22039a859ca38b6b",
+    "bytes": 2333808,
+    "notas": "La ciudad se enciende con el temporal: con lluvia o niebla suben las luces de ventanas, balizas y focos.",
+    "fecha": "2026-12-03"
   }
 }
