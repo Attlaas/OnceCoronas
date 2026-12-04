@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.44.0",
+  "version": "7.45.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "db433bd6cf719e7b1779087fde281776c41167f17a80268e22039a859ca38b6b",
-    "bytes": 2333808,
-    "notas": "La ciudad se enciende con el temporal: con lluvia o niebla suben las luces de ventanas, balizas y focos.",
-    "fecha": "2026-12-03"
+    "sha256": "30eecb8c16d2ab70d0e3f052c3b680e7ab0451eabf19eb0d288135376bb2d6e8",
+    "bytes": 2337667,
+    "notas": "Reflejos en el suelo mojado: farolas y coches dejan estelas de luz en el asfalto mojado.",
+    "fecha": "2026-12-04"
   }
 }
