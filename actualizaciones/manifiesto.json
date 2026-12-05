@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.45.0",
+  "version": "7.46.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "30eecb8c16d2ab70d0e3f052c3b680e7ab0451eabf19eb0d288135376bb2d6e8",
-    "bytes": 2337667,
-    "notas": "Reflejos en el suelo mojado: farolas y coches dejan estelas de luz en el asfalto mojado.",
-    "fecha": "2026-12-04"
+    "sha256": "a04d267d18f9976412ce471bab4416cd64c7419455bb692530c0413c240aa1ff",
+    "bytes": 2341659,
+    "notas": "Ondas en los charcos: las gotas de lluvia abren anillos en el agua.",
+    "fecha": "2026-12-05"
   }
 }
