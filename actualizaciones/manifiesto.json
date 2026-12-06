@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.46.0",
+  "version": "7.47.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "a04d267d18f9976412ce471bab4416cd64c7419455bb692530c0413c240aa1ff",
-    "bytes": 2341659,
-    "notas": "Ondas en los charcos: las gotas de lluvia abren anillos en el agua.",
-    "fecha": "2026-12-05"
+    "sha256": "fe954f9ce8546a6c78d5f6cd0fd053bfa78762311f1b3aecdefd3baea5aa9ddb",
+    "bytes": 2347810,
+    "notas": "Cápsulas de suministros en las batallas de superficie; ondas de la lluvia más visibles.",
+    "fecha": "2026-12-06"
   }
 }
