@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.48.0",
+  "version": "7.49.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "34d5f94e7d692c979250589ee6ffddbc0eb86a5ac1024834996249bb03de16e4",
-    "bytes": 2352904,
-    "notas": "Tormenta de iones: una zona que apaga los escudos durante 45 s.",
-    "fecha": "2026-12-07"
+    "sha256": "def31df0ca0b78a0e3043106cbf67098880657544243d601429bff4f5909dae4",
+    "bytes": 2359347,
+    "notas": "Refuerzos mercenarios: reclama la baliza roja y recibe cuatro tropas.",
+    "fecha": "2026-12-08"
   }
 }
