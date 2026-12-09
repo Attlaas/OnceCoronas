@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.49.0",
+  "version": "7.50.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "def31df0ca0b78a0e3043106cbf67098880657544243d601429bff4f5909dae4",
-    "bytes": 2359347,
-    "notas": "Refuerzos mercenarios: reclama la baliza roja y recibe cuatro tropas.",
-    "fecha": "2026-12-08"
+    "sha256": "39f3b2ce0d0eac35c1c5db97a29aa1f978319382c59c496de89a347880ec20a9",
+    "bytes": 2363366,
+    "notas": "Panel de eventos activos (cápsula, tormenta, baliza) con tiempo restante y la IA aparta sus tropas con escudo de las tormentas de iones.",
+    "fecha": "2026-12-09"
   }
 }
