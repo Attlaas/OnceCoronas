@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.50.0",
+  "version": "7.51.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "39f3b2ce0d0eac35c1c5db97a29aa1f978319382c59c496de89a347880ec20a9",
-    "bytes": 2363366,
-    "notas": "Panel de eventos activos (cápsula, tormenta, baliza) con tiempo restante y la IA aparta sus tropas con escudo de las tormentas de iones.",
-    "fecha": "2026-12-09"
+    "sha256": "49a7353262858fa06c1580233b460b387e4b48a2a7cb96cb464a11c4d77d243d",
+    "bytes": 2368434,
+    "notas": "Chatarra recuperable: los vehículos de tierra destruidos dejan chatarra que da suministros a la primera tropa que la recoge; la IA también va a por ella.",
+    "fecha": "2026-12-10"
   }
 }
