@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.51.0",
+  "version": "7.52.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "49a7353262858fa06c1580233b460b387e4b48a2a7cb96cb464a11c4d77d243d",
-    "bytes": 2368434,
-    "notas": "Chatarra recuperable: los vehículos de tierra destruidos dejan chatarra que da suministros a la primera tropa que la recoge; la IA también va a por ella.",
-    "fecha": "2026-12-10"
+    "sha256": "d2f37ba8cf7161b94d7a1db2dc9b7ff3cd4d56f1a2c78365e04c8e52c055826a",
+    "bytes": 2369995,
+    "notas": "Vehículos averiados: los vehículos de tierra echan humo bajo media vida y humo negro con chispas cuando están a punto de caer.",
+    "fecha": "2026-12-11"
   }
 }
