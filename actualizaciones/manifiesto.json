@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.52.0",
+  "version": "7.53.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "d2f37ba8cf7161b94d7a1db2dc9b7ff3cd4d56f1a2c78365e04c8e52c055826a",
-    "bytes": 2369995,
-    "notas": "Vehículos averiados: los vehículos de tierra echan humo bajo media vida y humo negro con chispas cuando están a punto de caer.",
-    "fecha": "2026-12-11"
+    "sha256": "c1a24aa8ea261e1ede80bb0b20b6e84ca5395443e7366e5732248171498cd5f5",
+    "bytes": 2373364,
+    "notas": "Botón de tropas ociosas encima del minimapa: tecla «.» para ir a la siguiente y Mayús/«:» para seleccionarlas todas.",
+    "fecha": "2026-12-12"
   }
 }
