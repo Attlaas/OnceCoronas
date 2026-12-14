@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.54.0",
+  "version": "7.55.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "e1615119d6d7772f66c7059bc464883249eafcf244eda60befb5b79e2d24c2a8",
-    "bytes": 2376600,
-    "notas": "Barra de grupos de control: pestañas con el número de cada grupo y sus tropas; clic selecciona, doble clic centra la cámara.",
-    "fecha": "2026-12-13"
+    "sha256": "cd23c41a335d8f421d4b589ff4471b164058d152a4e57c974043888f247c5459",
+    "bytes": 2379764,
+    "notas": "Flechas rojas en el borde de la pantalla cuando atacan a tus tropas fuera de la vista; al pulsarlas, la cámara va a la batalla.",
+    "fecha": "2026-12-14"
   }
 }
