@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.55.0",
+  "version": "7.56.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "cd23c41a335d8f421d4b589ff4471b164058d152a4e57c974043888f247c5459",
-    "bytes": 2379764,
-    "notas": "Flechas rojas en el borde de la pantalla cuando atacan a tus tropas fuera de la vista; al pulsarlas, la cámara va a la batalla.",
-    "fecha": "2026-12-14"
+    "sha256": "44235d4f0b1d6a0c1257e8ad58a0b1b9e160d23bc0938dbed411948d9b7a15d5",
+    "bytes": 2386130,
+    "notas": "Marcador de la partida: mantén Tab (o pulsa «Marcador») para ver tropas, estructuras, bajas y pérdidas de cada bando.",
+    "fecha": "2026-12-15"
   }
 }
