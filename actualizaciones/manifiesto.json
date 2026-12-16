@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.56.0",
+  "version": "7.57.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "44235d4f0b1d6a0c1257e8ad58a0b1b9e160d23bc0938dbed411948d9b7a15d5",
-    "bytes": 2386130,
-    "notas": "Marcador de la partida: mantén Tab (o pulsa «Marcador») para ver tropas, estructuras, bajas y pérdidas de cada bando.",
-    "fecha": "2026-12-15"
+    "sha256": "357b02584a5e26cf73d9d83d5080072b23afa59e5ed603adcfbccd03df0219fb",
+    "bytes": 2394185,
+    "notas": "Lluvia de meteoritos: un nuevo evento marca una zona en naranja y, 12 s después, caen meteoritos que dejan fragmentos con suministros.",
+    "fecha": "2026-12-16"
   }
 }
