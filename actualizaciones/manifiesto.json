@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.58.0",
+  "version": "7.59.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "e7f9deadfb9ad8ef7182e0c4df64c6656d576b191c3c9cb8526720ea6fa655de",
-    "bytes": 2398280,
-    "notas": "Producción continua: selecciona un edificio de producción y pulsa W para que vuelva a entrenar la última tropa cuando se vacíe la cola.",
-    "fecha": "2026-12-17"
+    "sha256": "de49395544ce60b672dd52f6ef0de1eeb3bc81bda8523d23856e48577bd0b510",
+    "bytes": 2401772,
+    "notas": "Voz del asesor: los avisos importantes se dicen en voz alta con la voz en español del sistema (se apaga en Ajustes > Sonido).",
+    "fecha": "2026-12-18"
   }
 }
