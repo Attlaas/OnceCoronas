@@ -3,13 +3,9 @@
   "version": "7.60.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "de49395544ce60b672dd52f6ef0de1eeb3bc81bda8523d23856e48577bd0b510",
-    "bytes": 2401772,
-    "notas": "Voz del asesor: los avisos importantes se dicen en voz alta con la voz en español del sistema (se apaga en Ajustes > Sonido).",
-    "fecha": "2026-12-18"
-  },
-  "sha256": "d2215ddf41cd39ca6a98a580c9920b7f90aee23a4d1ae3208cf0681398a64e39",
-  "bytes": 2406400,
-  "notas": "Patrullar: nueva orden (tecla G) para que las tropas vayan y vuelvan entre dos puntos atacando todo lo que encuentran.",
-  "fecha": "2026-12-19"
+    "sha256": "d2215ddf41cd39ca6a98a580c9920b7f90aee23a4d1ae3208cf0681398a64e39",
+    "bytes": 2406400,
+    "notas": "Patrullar: nueva orden (tecla G) para que las tropas vayan y vuelvan entre dos puntos atacando todo lo que encuentran.",
+    "fecha": "2026-12-19"
+  }
 }
