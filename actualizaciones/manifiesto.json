@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.60.0",
+  "version": "7.61.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "d2215ddf41cd39ca6a98a580c9920b7f90aee23a4d1ae3208cf0681398a64e39",
-    "bytes": 2406400,
-    "notas": "Patrullar: nueva orden (tecla G) para que las tropas vayan y vuelvan entre dos puntos atacando todo lo que encuentran.",
-    "fecha": "2026-12-19"
+    "sha256": "cd538352394698182a6922c09cd3bf21447a6dfbc245b4f6aad2541b97be07e2",
+    "bytes": 2410314,
+    "notas": "Mantener posición: nueva orden (tecla D) para que las tropas se queden en su sitio y disparen a lo que entre en su alcance.",
+    "fecha": "2026-12-24"
   }
 }
