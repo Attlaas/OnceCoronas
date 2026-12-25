@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.61.0",
+  "version": "7.62.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "cd538352394698182a6922c09cd3bf21447a6dfbc245b4f6aad2541b97be07e2",
-    "bytes": 2410314,
-    "notas": "Mantener posición: nueva orden (tecla D) para que las tropas se queden en su sitio y disparen a lo que entre en su alcance.",
-    "fecha": "2026-12-24"
+    "sha256": "0a68e932572e7ab0c589f9a9ee0d88dd1ac1b5a3349997345a28943bd375d58a",
+    "bytes": 2412928,
+    "notas": "Retirada: nueva orden (tecla V) para que las tropas vuelvan a la base más cercana sin pararse a pelear.",
+    "fecha": "2026-12-25"
   }
 }
