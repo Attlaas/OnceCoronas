@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.62.0",
+  "version": "7.63.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "0a68e932572e7ab0c589f9a9ee0d88dd1ac1b5a3349997345a28943bd375d58a",
-    "bytes": 2412928,
-    "notas": "Retirada: nueva orden (tecla V) para que las tropas vuelvan a la base más cercana sin pararse a pelear.",
-    "fecha": "2026-12-25"
+    "sha256": "067f7d0fc4cd4325f955167769eba25759478bd136ce9481ab996aaf20093602",
+    "bytes": 2416371,
+    "notas": "Banderas de reunión: cada punto de reunión de tus edificios muestra una bandera con tu color.",
+    "fecha": "2026-12-26"
   }
 }
