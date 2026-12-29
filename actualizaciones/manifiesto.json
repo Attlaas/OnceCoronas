@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.65.0",
+  "version": "7.66.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "0e04a432010e9e38b431527ebbc1e25d0193cc337615a7806addc9e197d9e2f6",
-    "bytes": 2422609,
-    "notas": "Órdenes en cola: Mayús + clic derecho encadena puntos de ruta; con Atacar + Mayús, ataque-movimiento.",
-    "fecha": "2026-12-28"
+    "sha256": "073dd746ea6ed96e173c4fc97f30ef72559f78b55eceab04655bba932f3ba8fa",
+    "bytes": 2426018,
+    "notas": "Cursor inteligente: corchetes cian sobre lo tuyo, rojos sobre el enemigo y mira de ataque con tropas seleccionadas.",
+    "fecha": "2026-12-29"
   }
 }
