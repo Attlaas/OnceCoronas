@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.67.0",
+  "version": "7.68.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "6dd3b3dcb6fd6aa2bcca69bc47b75e7e2f24424906ab7480962d415b99b441f4",
-    "bytes": 2430754,
-    "notas": "Reparar estructuras (tecla D) pagando suministros; el cursor señala lo que atacaría el clic derecho.",
-    "fecha": "2026-12-30"
+    "sha256": "b62e3c728e13fa1c3f4b22bb2523177afe17a0c2c40fbf7631ecc6f8e6f45919",
+    "bytes": 2435870,
+    "notas": "Fuegos artificiales al ganar y en Nochevieja/Año Nuevo; el panel de eventos ya no pierde clics.",
+    "fecha": "2026-12-31"
   }
 }
