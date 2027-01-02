@@ -1,11 +1,11 @@
 {
   "applicationId": "es.oncecoronas.juego",
-  "version": "7.69.0",
+  "version": "7.70.0",
   "resourcesURL": "https://raw.githubusercontent.com/Attlaas/OnceCoronas/main/actualizaciones/resources.neu",
   "data": {
-    "sha256": "0f2c04016da4482ffeafe706cae99015665acd175245acd13d542e5541eff16e",
-    "bytes": 2437740,
-    "notas": "La IA (Veterano, Élite, Leyenda) también repara sus estructuras con las mismas reglas que tú.",
-    "fecha": "2027-01-01"
+    "sha256": "c5c225a3b8a85d7e24091711efc172cccc0be1ed5d093aaa6d27ed2cd31a9cf1",
+    "bytes": 2440067,
+    "notas": "Atajos de cámara: H repetida recorre tus bases; Mayús+F2-F4 guarda una vista y F2-F4 vuelve a ella.",
+    "fecha": "2027-01-02"
   }
 }
